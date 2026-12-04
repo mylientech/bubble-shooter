@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff4fa">
+  <title>Bubble Shooter – Pastel Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">CANDY ARCADE</p>
+        <h1>Bubble Shooter <span>✦</span></h1>
+        <p class="subtitle">Bắn bóng, ghép màu và chinh phục bảng chơi!</p>
+      </div>
+      <div class="mascot" aria-hidden="true">🧸🌸</div>
+    </header>
+
+    <section class="stats" aria-label="Thông tin trò chơi">
+      <div class="stat"><span>⭐ Điểm</span><strong id="score">0</strong></div>
+      <div class="stat"><span>🎯 Lượt bắn</span><strong id="shots">30</strong></div>
+      <div class="stat"><span>🏆 Kỷ lục</span><strong id="best">0</strong></div>
+    </section>
+
+    <section class="game-card">
+      <div class="canvas-wrap">
+        <canvas id="game" width="360" height="560" aria-label="Bảng chơi Bubble Shooter"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-icon">🫧</div>
+          <h2 id="overlay-title">Bubble Party!</h2>
+          <p id="overlay-message">Ghép ít nhất 3 bóng cùng màu để làm chúng biến mất.</p>
+          <button id="start-button" class="button button-primary">Bắt đầu chơi 💗</button>
+        </div>
+      </div>
+      <div class="game-footer">
+        <div class="next-bubble"><span>BÓNG TIẾP THEO</span><i id="next-color"></i></div>
+        <button id="restart-button" class="button button-light">↻ Chơi lại</button>
+      </div>
+    </section>
+
+    <p class="instructions">👆 Chạm hoặc click vào bảng để ngắm và bắn bóng.<br>
+      Ghép từ 3 bóng cùng màu trở lên để ghi điểm.</p>
+    <footer>Made with 💗 · Pastel Bubble Shooter</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
